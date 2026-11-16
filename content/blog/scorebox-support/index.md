@@ -25,6 +25,12 @@ Please include your device (iPhone, iPad or Mac) and the app version (at the bot
 
 ## 자주 묻는 질문
 
+**어디에서 받나요?**
+App Store 에서 «ScoreBox 악보함» 을 찾으세요. 무료이고, 한 번 받으면 같은 Apple 계정의 다른 기기에도 설치됩니다.
+- **Mac** — [Mac App Store](https://apps.apple.com/app/id6834048589?platform=mac) (macOS 15 이상)
+- **iPad** — [App Store](https://apps.apple.com/app/id6834048589?platform=ipad) (iPadOS 18 이상)
+- **iPhone** — [App Store](https://apps.apple.com/app/id6834048589?platform=iphone) (iOS 18 이상)
+
 **앱에 악보가 들어 있나요?**
 아니요. 악보함은 악보를 담는 그릇입니다. 정당하게 가지고 있는 악보 파일(PDF · PNG · JPG · WebP)을 넣어 쓰세요.
 
@@ -41,6 +47,12 @@ iCloud 동기화를 켜거나, 옛 기기에서 **백업 만들기** 로 폴더�
 블루투스 페이지 터너 페달을 기기에 연결하고 악보를 전체 화면으로 여세요. 다음 쪽 · 이전 쪽 키(화살표 · PageDown 등)로 동작하는 페달이면 됩니다.
 
 ## FAQ
+
+**Where do I get it?**
+Search the App Store for "ScoreBox 악보함". It's free, and once you get it, it installs on your other devices signed in to the same Apple Account.
+- **Mac** — [Mac App Store](https://apps.apple.com/app/id6834048589?platform=mac) (macOS 15 or later)
+- **iPad** — [App Store](https://apps.apple.com/app/id6834048589?platform=ipad) (iPadOS 18 or later)
+- **iPhone** — [App Store](https://apps.apple.com/app/id6834048589?platform=iphone) (iOS 18 or later)
 
 **Does the app include sheet music?**
 No. ScoreBox is a container; add score files (PDF, PNG, JPG, WebP) that you lawfully own.

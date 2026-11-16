@@ -17,7 +17,9 @@ sbx:
   title: "흩어진 악보를<br><em>한 곡씩</em> 모으고,<br>예배 때는 <b>넘기기만</b>."
   lead: "가지고 있는 악보 파일(PDF · PNG · JPG · WebP)을 곡별로 정리하고, 예배 때는 콘티 순서대로 전체 화면에서 넘깁니다. 찬양팀 인도자와 반주자를 위해 만들었습니다."
   buttons:
-    - { small: "iPhone · iPad · Mac", label: "App Store · 심사 준비 중" }
+    - { url: "https://apps.apple.com/app/id6834048589?platform=mac", small: "Mac", label: "Mac App Store" }
+    - { url: "https://apps.apple.com/app/id6834048589?platform=ipad", small: "iPad", label: "App Store" }
+    - { url: "https://apps.apple.com/app/id6834048589?platform=iphone", small: "iPhone", label: "App Store" }
   platforms: "iPhone · iPad · Mac &nbsp;·&nbsp; 무료 · 광고 없음 · 계정 없이 바로 시작"
   hero:
     image: "icon.webp"
@@ -53,7 +55,7 @@ sbx:
       title: "백업과 되살리기"
       text: "자료 전체를 폴더 하나로 백업하고, 다른 기기에서 되살립니다. 되살리기는 없는 것만 더하고 덮어쓰지 않습니다."
   devicesHeading: "기기마다 <span>잘하는 일</span>"
-  devicesLead: "한 앱이 세 기기에서 돌아갑니다. 같은 App Store 링크에서 받습니다."
+  devicesLead: "한 앱이 세 기기에서 돌아갑니다. 한 번 받으면 같은 Apple 계정의 Mac · iPad · iPhone 어디서나 무료로 설치됩니다."
   devices:
     - { name: "iPad", text: "예배 중 악보 보기에 가장 알맞습니다. 보면대에 올려 두고 페달로 넘깁니다." }
     - { name: "Mac", text: "폴더에서 수백 곡을 한꺼번에 가져오고, 곡 정보와 콘티를 큰 화면에서 정리합니다." }
