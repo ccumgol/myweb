@@ -17,7 +17,7 @@ sbx:
   title: "Gather scattered scores<br><em>song by song</em>,<br>then just <b>turn pages</b>."
   lead: "Put the sheet music you already own (PDF, PNG, JPG, WebP) in order by song, and on Sunday turn pages full screen in setlist order. Made for worship leaders and accompanists."
   buttons:
-    - { url: "https://apps.apple.com/app/id6834048589?platform=mac", small: "Mac", label: "Mac App Store" }
+    - { url: "https://apps.apple.com/app/id6834048589?platform=mac", small: "Mac · Apple silicon", label: "Get the iPad app" }
     - { url: "https://apps.apple.com/app/id6834048589?platform=ipad", small: "iPad", label: "App Store" }
     - { url: "https://apps.apple.com/app/id6834048589?platform=iphone", small: "iPhone", label: "App Store" }
   platforms: "iPhone · iPad · Mac &nbsp;·&nbsp; Free · No ads · No account"
@@ -55,7 +55,7 @@ sbx:
       title: "Back up and restore"
       text: "Back up everything into one folder and restore it on another device. Restore only adds what is missing and never overwrites."
   devicesHeading: "What each <span>device does best</span>"
-  devicesLead: "One app runs on all three. Get it once and it installs free on every Mac, iPad and iPhone signed in to the same Apple Account."
+  devicesLead: "One app runs on all three. Get it once and it installs free on your iPad and iPhone signed in to the same Apple Account; on Apple silicon Macs it runs as the iPad app. A native Mac version is on the way."
   devices:
     - { name: "iPad", text: "The best fit for reading scores during worship. Put it on the music stand and turn pages with a pedal." }
     - { name: "Mac", text: "Import hundreds of songs from folders at once and tidy song details and setlists on a big screen." }

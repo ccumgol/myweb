@@ -27,7 +27,7 @@ Please include your device (iPhone, iPad or Mac) and the app version (at the bot
 
 **어디에서 받나요?**
 App Store 에서 «ScoreBox 악보함» 을 찾으세요. 무료이고, 한 번 받으면 같은 Apple 계정의 다른 기기에도 설치됩니다.
-- **Mac** — [Mac App Store](https://apps.apple.com/app/id6834048589?platform=mac) (macOS 15 이상)
+- **Mac** — [Mac App Store](https://apps.apple.com/app/id6834048589?platform=mac) — Apple 실리콘(M1 이상) Mac · macOS 15 이상에서 iPad 앱으로 실행됩니다. 정식 Mac 판은 준비 중입니다.
 - **iPad** — [App Store](https://apps.apple.com/app/id6834048589?platform=ipad) (iPadOS 18 이상)
 - **iPhone** — [App Store](https://apps.apple.com/app/id6834048589?platform=iphone) (iOS 18 이상)
 
@@ -50,7 +50,7 @@ iCloud 동기화를 켜거나, 옛 기기에서 **백업 만들기** 로 폴더�
 
 **Where do I get it?**
 Search the App Store for "ScoreBox 악보함". It's free, and once you get it, it installs on your other devices signed in to the same Apple Account.
-- **Mac** — [Mac App Store](https://apps.apple.com/app/id6834048589?platform=mac) (macOS 15 or later)
+- **Mac** — [Mac App Store](https://apps.apple.com/app/id6834048589?platform=mac) — runs as the iPad app on Apple silicon (M1 or later) Macs with macOS 15 or later. A native Mac version is on the way.
 - **iPad** — [App Store](https://apps.apple.com/app/id6834048589?platform=ipad) (iPadOS 18 or later)
 - **iPhone** — [App Store](https://apps.apple.com/app/id6834048589?platform=iphone) (iOS 18 or later)
 
