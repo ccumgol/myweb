@@ -16,9 +16,9 @@ draft: false
 
 You can add a Bible module file in e-Sword format (.bbli, .bblx) to copyBible as a new translation. This works in copyBible 1.1 or later on Mac and Windows.
 
-> **Version 1.2.0 is in review** — showing these steps inside the app, with pictures and a Copy path button, comes with 1.2.0. It is being reviewed by the Mac App Store and the Microsoft Store now, and the app updates itself once it is approved. Importing itself already works in 1.1 by following the steps below.
+> **Please do not import copyrighted translations** — copyrighted translations offered free in e-Sword are licensed by their publishers for use inside e-Sword. From copyBible 1.2.1, modules whose notice says they are used by permission or must not be reproduced are not imported (the update is going through store review now). Public-domain translations (such as the KJV) and modules you made yourself can still be imported.
 
-The app comes with Korean 개역한글 and the KJV, whose copyrights have expired. Please add other translations **only if you clearly have the right to use them** — public-domain translations (such as the KJV), modules you made yourself, or translations whose publisher allows it. Copyrighted translations offered free in e-Sword may be licensed for use inside e-Sword only. copyBible does not unlock locked modules.
+The app comes with Korean 개역한글 and the KJV, whose copyrights have expired. Please add other translations **only if you clearly have the right to use them** — public-domain translations (such as the KJV), modules you made yourself, or translations whose publisher allows it. Copyrighted translations offered free in e-Sword may be licensed for use inside e-Sword only. copyBible does not unlock locked modules, and from 1.2.1 it does not import modules whose notice says they are used by permission or must not be reproduced.
 
 ## 1. Find the module file
 
@@ -43,7 +43,7 @@ Click the copyBible icon in the menu bar (the notification area on Windows) › 
 - **Mac** — when the file dialog opens, press **⌘⇧G**, paste the path above and press Return. Select the .bbli file to add and click **Open**.
 - **Windows** — paste the path above into the address bar at the top of the file dialog and press Enter. Select the .bblx file to add and click **Open**.
 
-From 1.2.0 (in review), expanding **How to import an e-Sword module** on the same screen shows these steps with a Copy path button. The pictures show version 1.2.0.
+From 1.2.0, expanding **How to import an e-Sword module** on the same screen shows these steps with a Copy path button. The pictures show version 1.2.0.
 
 ## 3. It becomes a new translation
 
@@ -58,6 +58,7 @@ The pictures show the KJV module that comes with e-Sword X (public domain) actua
 ## If it does not work
 
 - **Locked modules** — modules locked so that only e-Sword can open them cannot be imported.
+- **Copyrighted translations** — modules whose notice says they are used by permission or must not be reproduced are not imported (from 1.2.1). Modules that still carry an old notice are blocked too, even if the text is now public domain — 개역한글 and the KJV are already built in.
 - **Can't see the folder (Mac)** — the Library folder is hidden, so browsing to it is hard. Type the path with ⌘⇧G instead.
 - For anything else, email us from the [support page](/copyBible/support/).
 
