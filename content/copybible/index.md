@@ -20,8 +20,8 @@ cb:
     keys: ["Ctrl", "Alt", "B"]
     text: "윈도우 · 맥은 ⌥ Space"
   buttons:
+    - { small: "Mac", label: "Mac App Store 에서 받기", url: "https://apps.apple.com/app/id6832167708" }
     - { small: "Windows", label: "Microsoft Store 에서 받기", url: "https://apps.microsoft.com/detail/9NMQGBJ22TN9" }
-    - { small: "Mac", label: "Mac App Store · 출시 준비 중" }
   platforms: "Windows 10/11 · macOS(인텔·애플 실리콘) &nbsp;·&nbsp; 개역한글·KJV 내장, 인터넷 없이 씁니다"
   hero:
     image: "panel-verse.webp"
@@ -84,7 +84,7 @@ cb:
     - heading: "원하면 직접 더할 수 있는 것"
       items:
         - { name: "API.Bible", note: "scripture.api.bible 에서 무료 키를 받아 넣으면, 그 키로 쓸 수 있는 역본을 더합니다. 찾는 장만 받아 쓰고 약관대로 30일까지만 보관합니다." }
-        - { name: "내 성경 파일", note: "TXT · CSV · XML(Zefania · OSIS · OpenSong) 파일이나 e-Sword 성경 모듈(.bbli · .bblx)을 올리면 새 역본으로 더해집니다. 개역한글을 내보내 교회에서 쓰는 표기로 고쳐 다시 올릴 수도 있습니다." }
+        - { name: "내 성경 파일", note: "TXT · CSV · XML(Zefania · OSIS · OpenSong) 파일이나 e-Sword 성경 모듈(.bbli · .bblx)을 올리면 새 역본으로 더해집니다(아래 ‘e-Sword 모듈 가져오기’ 안내). 개역한글을 내보내 교회에서 쓰는 표기로 고쳐 다시 올릴 수도 있습니다." }
   biblesNote: "앱에는 저작권이 끝난 개역한글과 KJV 만 들어 있습니다. 다른 역본은 <b>사용 권한이 있는 경우에만</b> 직접 더해 주세요."
   price:
     heading: "값은 이게 전부입니다"
@@ -102,6 +102,7 @@ cb:
     note: "한 잔이면 충분합니다 · buymeacoffee.com/ccumgol"
   promise: "말씀을 찾는 시간은 줄이고, 말씀을 나누는 데 더 마음을 쓰시도록."
   links:
+    - { label: "e-Sword 모듈 가져오기", url: "/copyBible/e-sword/" }
     - { label: "지원 · 문의", url: "/copyBible/support/" }
     - { label: "개인정보 처리방침", url: "/copyBible/privacy/" }
     - { label: "English", url: "/en/copyBible/" }

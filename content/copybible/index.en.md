@@ -20,8 +20,8 @@ cb:
     keys: ["Ctrl", "Alt", "B"]
     text: "on Windows · ⌥ Space on a Mac"
   buttons:
+    - { small: "Mac", label: "Get it on the Mac App Store", url: "https://apps.apple.com/app/id6832167708" }
     - { small: "Windows", label: "Get it from Microsoft Store", url: "https://apps.microsoft.com/detail/9NMQGBJ22TN9" }
-    - { small: "Mac", label: "Mac App Store · coming soon" }
   platforms: "Windows 10/11 · macOS (Intel and Apple silicon) &nbsp;·&nbsp; the interface is in Korean; the KJV is built in and works offline"
   hero:
     image: "panel-en.webp"
@@ -102,6 +102,7 @@ cb:
     note: "One cup is plenty · buymeacoffee.com/ccumgol"
   promise: "Less time looking for the verse, more care in sharing it."
   links:
+    - { label: "Import an e-Sword module", url: "/en/copyBible/e-sword/" }
     - { label: "Support", url: "/copyBible/support/" }
     - { label: "Privacy Policy", url: "/copyBible/privacy/" }
     - { label: "한국어", url: "/copyBible/" }
