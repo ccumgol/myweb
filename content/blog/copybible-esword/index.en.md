@@ -17,6 +17,7 @@ draft: false
 You can add a Bible module you use in e-Sword (.bbli, .bblx) to copyBible as a new translation. This works in copyBible 1.1 or later on Mac and Windows.
 
 > **Version 1.2.0 is in review** — showing these steps inside the app, with pictures and a Copy path button, comes with 1.2.0. It is being reviewed by the Mac App Store and the Microsoft Store now, and the app updates itself once it is approved. Importing itself already works in 1.1 by following the steps below.
+
 The app comes with Korean 개역한글 and the KJV, whose copyrights have expired. Please add other translations **only if you have the right to use them**.
 
 ## 1. Find the module file
