@@ -3,7 +3,7 @@ title: "copyBible — Import an e-Sword Bible Module"
 date: 2026-11-27T09:00:00-05:00
 url: "/en/copyBible/e-sword/"
 aliases: ["/en/copybible/e-sword/"]
-summary: "How to add a Bible module you use in e-Sword (.bbli, .bblx) to copyBible as a new translation, step by step with pictures."
+summary: "How to add a Bible module file in e-Sword format (.bbli, .bblx) to copyBible as a new translation, step by step with pictures."
 showDate: false
 showReadingTime: false
 showTableOfContents: false
@@ -14,11 +14,11 @@ draft: false
 
 [← copyBible home](/en/copyBible/) · [한국어](/copyBible/e-sword/)
 
-You can add a Bible module you use in e-Sword (.bbli, .bblx) to copyBible as a new translation. This works in copyBible 1.1 or later on Mac and Windows.
+You can add a Bible module file in e-Sword format (.bbli, .bblx) to copyBible as a new translation. This works in copyBible 1.1 or later on Mac and Windows.
 
 > **Version 1.2.0 is in review** — showing these steps inside the app, with pictures and a Copy path button, comes with 1.2.0. It is being reviewed by the Mac App Store and the Microsoft Store now, and the app updates itself once it is approved. Importing itself already works in 1.1 by following the steps below.
 
-The app comes with Korean 개역한글 and the KJV, whose copyrights have expired. Please add other translations **only if you have the right to use them**.
+The app comes with Korean 개역한글 and the KJV, whose copyrights have expired. Please add other translations **only if you clearly have the right to use them** — public-domain translations (such as the KJV), modules you made yourself, or translations whose publisher allows it. Copyrighted translations offered free in e-Sword may be licensed for use inside e-Sword only. copyBible does not unlock locked modules.
 
 ## 1. Find the module file
 
@@ -60,6 +60,8 @@ The pictures show the KJV module that comes with e-Sword X (public domain) actua
 - **Locked modules** — modules locked so that only e-Sword can open them cannot be imported.
 - **Can't see the folder (Mac)** — the Library folder is hidden, so browsing to it is hard. Type the path with ⌘⇧G instead.
 - For anything else, email us from the [support page](/copyBible/support/).
+
+<small>e-Sword is a trademark of Rick Meyers. copyBible is not affiliated with e-Sword and is not made or endorsed by it.</small>
 
 ---
 

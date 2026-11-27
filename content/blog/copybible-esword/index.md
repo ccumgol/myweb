@@ -3,7 +3,7 @@ title: "copyBible — e-Sword 성경 모듈 가져오기"
 date: 2026-11-27T09:00:00-05:00
 url: "/copyBible/e-sword/"
 aliases: ["/copybible/e-sword/"]
-summary: "e-Sword 에서 쓰던 성경 모듈(.bbli · .bblx)을 copyBible 의 새 역본으로 가져오는 방법을 그림과 함께 안내합니다."
+summary: "e-Sword 형식의 성경 모듈 파일(.bbli · .bblx)을 copyBible 의 새 역본으로 가져오는 방법을 그림과 함께 안내합니다."
 showDate: false
 showReadingTime: false
 showTableOfContents: false
@@ -14,11 +14,11 @@ draft: false
 
 [← copyBible 홈](/copyBible/) · [English](/en/copyBible/e-sword/)
 
-e-Sword 에서 쓰던 성경 모듈(.bbli · .bblx)을 copyBible 에 새 역본으로 더할 수 있습니다. 맥과 윈도우의 copyBible 1.1 이상에서 됩니다.
+e-Sword 형식의 성경 모듈 파일(.bbli · .bblx)을 copyBible 에 새 역본으로 더할 수 있습니다. 맥과 윈도우의 copyBible 1.1 이상에서 됩니다.
 
 > **1.2.0 업데이트 심사 중** — 이 안내를 앱 안에서 그림과 함께 보여 주고 모듈 폴더 경로를 복사해 주는 기능은 1.2.0 부터 들어갑니다. 1.2.0 은 지금 Mac App Store · Microsoft Store 에서 심사를 받고 있고, 통과하면 앱이 자동으로 업데이트됩니다. 가져오기 자체는 지금 쓰시는 1.1 에서도 아래 순서대로 됩니다.
 
-앱에 기본으로 들어 있는 역본은 저작권이 끝난 개역한글과 KJV 입니다. 다른 역본은 **사용 권한이 있는 경우에만** 더해 주세요.
+앱에 기본으로 들어 있는 역본은 저작권이 끝난 개역한글과 KJV 입니다. 다른 역본은 **쓸 권리가 분명한 경우에만** 더해 주세요 — 공개 영역 역본(KJV 등), 직접 만든 모듈, 출판사가 허락한 역본처럼요. e-Sword 에서 무료로 받은 저작권 역본은 e-Sword 안에서만 쓰도록 허락된 것일 수 있습니다. copyBible 은 잠긴 모듈을 풀지 않습니다.
 
 ## 1. 모듈 파일 찾기
 
@@ -60,6 +60,8 @@ C:\Program Files (x86)\e-Sword
 - **잠긴 모듈** — e-Sword 안에서만 열리도록 잠긴 모듈은 가져올 수 없습니다.
 - **폴더가 보이지 않을 때 (맥)** — Library 폴더는 숨겨져 있어 그냥 찾아 들어가기 어렵습니다. ⌘⇧G 로 경로를 직접 넣어 주세요.
 - 그 밖의 문제는 [지원 페이지](/copyBible/support/) 의 이메일로 알려 주세요.
+
+<small>e-Sword 는 Rick Meyers 의 상표입니다. copyBible 은 e-Sword 와 관계가 없으며, e-Sword 가 만들거나 보증한 앱이 아닙니다.</small>
 
 ---
 
